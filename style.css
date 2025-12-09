@@ -1,0 +1,121 @@
+:root {
+  --Blue-500: hsl(215, 51%, 70%);
+  --Cyan-400: hsl(178, 100%, 50%);
+  --cyan-T: hsla(178, 100%, 50%, 0.5);
+  --Blue-950: hsl(217, 54%, 11%);
+  --Blue-900: hsl(216, 50%, 16%);
+  --Blue-800: hsl(215, 32%, 27%);
+  --White: hsl(0, 0%, 100%);
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+h3 {
+  color: var(--White);
+}
+p {
+  color: var(--Blue-500);
+}
+.eth {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--Cyan-400);
+}
+.time {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--Blue-500);
+}
+.creation {
+  color: var(--Blue-500);
+  display: flex;
+  align-items: center;
+}
+
+body {
+  background-color: var(--Blue-900);
+  place-content: center;
+  display: grid;
+  height: 100vh;
+}
+.firstcontain {
+  background-color: var(--Blue-800);
+  width: 350px;
+  height: 600px;
+  display: inline;
+  border-radius: 20px;
+  box-sizing: border-box;
+  padding: 20px;
+  box-shadow: 10px 30px 8px  var(--Blue-950);
+  box-shadow: 10px 10px 30px 8px  var(--Blue-950);
+}
+.smallpic {
+  width: 50px;
+  height: 50px;
+  margin: auto;
+  display: none;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("./images/icon-view.svg");
+}
+.picture {
+  width: 310px;
+  height: 300px;
+  border-radius: 20px;
+  place-content: center;
+  background-image: url("./images/image-equilibrium.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-items: center;
+}
+.cost {
+  justify-content: space-between;
+  display: flex;
+  margin: 0;
+  align-content: center;
+  text-align: center;
+  border-bottom: 1px solid var(--Blue-500);
+  padding-bottom: 30px;
+}
+.ed {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border-radius: 20px;
+  cursor: pointer;
+  color: white;
+  padding-top: 105px;
+  margin-top: none;
+}
+.pt {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--White);
+  border-radius: 50%;
+  display: flex;
+}
+a {
+  text-decoration: none;
+  color: var(--White);
+  padding-left: 4px;
+}
+.picture:hover {
+  box-shadow: inset 0 0 0 1000px var(--cyan-T);
+}
+.picture:hover .smallpic {
+  display: block;
+}
+.cree {
+    margin-left: 10px;
+}
+a:hover {
+    color: var(--Cyan-400);
+}
